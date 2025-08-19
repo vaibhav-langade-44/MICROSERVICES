@@ -1,0 +1,5 @@
+package com.quizService.service;
+
+public interface QuestionClient {
+
+}

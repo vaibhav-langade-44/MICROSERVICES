@@ -1,0 +1,10 @@
+1739167545343	Delete element
+1739167672248	Rename package 'com.quizService.controller'
+1739167694378	Rename package 'com.quizService.entities'
+1739167707301	Rename package 'com.quizService.repositories'
+1739167718558	Rename package 'com.quizService.service'
+1739167738189	Rename type 'Quiz'
+1739167969569	Rename type 'QuizRepo'
+1739168093916	Rename type 'QuizService'
+1739168104966	Rename type 'QuizServiceImpl'
+1739169027122	Rename type 'QuizController'

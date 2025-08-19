@@ -1,0 +1,6 @@
+spring.application.name=serviceRegistry
+server.port=8083
+
+#disable as a client to this service registry
+
+eureka.client.register-with-eureka=false

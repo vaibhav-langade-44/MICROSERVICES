@@ -1,0 +1,5 @@
+package com.quizService.entities;
+
+public class Question {
+
+}
